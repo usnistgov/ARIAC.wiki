@@ -4,7 +4,7 @@ GEAR is the software used by teams participating in the Agile Robotics for Indus
 ## [Documentation](https://github.com/usnistgov/ARIAC/wiki/Documentation)
 Specifications of the NIST Agile Robotics for Industrial Automation Competition (ARIAC) and the GEAR software. 
 
-## Tutorials
+## [Tutorials]((https://github.com/usnistgov/ARIAC/wiki/Tutorials)
 A set of tutorials to help you get started with the NIST Agile Robotics for Industrial Automation Competition (ARIAC).
 
 ## Qualifiers
