@@ -1,2 +1,17 @@
 # Gazebo Environment for Agile Robotics (GEAR)
 GEAR is the software used by teams participating in the Agile Robotics for Industrial Automation Competition (ARIAC) hosted by the National Institute of Standards and Technology (NIST).
+
+## Click here for Documentation
+Specifications of the NIST Agile Robotics for Industrial Automation Competition (ARIAC) and the GEAR software. 
+
+## Tutorials
+A set of tutorials to help you get started with the NIST Agile Robotics for Industrial Automation Competition (ARIAC).
+
+## Qualifiers
+Details of the released qualification tasks for ARIAC.
+
+## Finals
+Details of how the ARIAC Finals will run.
+
+## News
+Details of changes to the ARIAC software and documentation.
