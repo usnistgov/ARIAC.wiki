@@ -2,14 +2,14 @@
 GEAR is the software used by teams participating in the Agile Robotics for Industrial Automation Competition (ARIAC) hosted by the National Institute of Standards and Technology (NIST).
 
 1. Competition Specifications
-* The specifications of the ARIAC competition.
-* * Competition scenarios.
-* * Sensors available.
-* Scoring Metrics
-* Agility Challenges
-Product and Coordinate Frame Specifications
-System Requirements
-The system requirements for GEAR.
+  * The specifications of the ARIAC competition.
+    * Competition scenarios.
+    * Sensors available.
+  * Scoring Metrics
+  * Agility Challenges
+  * Product and Coordinate Frame Specifications
+2. System Requirements
+  * The system requirements for GEAR.
 Competition Interface
 How contestants are to communicate with GEAR.
 ARIAC Update Policy
