@@ -7,7 +7,7 @@ Specifications of the NIST Agile Robotics for Industrial Automation Competition 
 ## [Tutorials](https://github.com/usnistgov/ARIAC/wiki/Tutorials)
 A set of tutorials to help you get started with the NIST Agile Robotics for Industrial Automation Competition (ARIAC).
 
-## Qualifiers
+## [Qualifiers](https://github.com/usnistgov/ARIAC/wiki/Qualifiers)
 Details of the released qualification tasks for ARIAC.
 
 ## Finals
