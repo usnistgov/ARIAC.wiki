@@ -3,8 +3,8 @@ GEAR is the software used by teams participating in the Agile Robotics for Indus
 
 1. Competition Specifications
 * The specifications of the ARIAC competition.
-**  Competition scenarios.
-** Sensors available.
+* * Competition scenarios.
+* * Sensors available.
 * Scoring Metrics
 * Agility Challenges
 Product and Coordinate Frame Specifications
