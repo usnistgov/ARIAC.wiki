@@ -10,8 +10,8 @@ A set of tutorials to help you get started with the NIST Agile Robotics for Indu
 ## [Qualifiers](https://github.com/usnistgov/ARIAC/wiki/Qualifiers)
 Details of the released qualification tasks for ARIAC.
 
-## Finals
+## [Finals](https://github.com/usnistgov/ARIAC/wiki/Finals)
 Details of how the ARIAC Finals will run.
 
-## News
+## [News](https://github.com/usnistgov/ARIAC/wiki/News)
 Details of changes to the ARIAC software and documentation.
