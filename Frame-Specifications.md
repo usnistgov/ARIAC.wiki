@@ -52,7 +52,7 @@ An order could contain a product that requires to be flipped, in which case the 
 
 ### Determining the product pose in the tray programmatically
 The logical camera reports the pose of products and shipping boxes with respect to the pose of the camera.
-See the [sensor interface tutorial](./tutorials/sensor_interface) for details of how to use this sensor to programmatically determine the pose of products on the trays.
+See the [sensor interface tutorial](./Tutorials:-Sensor-Interface) for details of how to use this sensor to programmatically determine the pose of products on the trays.
 
 Other sensors can also be used if combined with perception algorithms.
 Note that some parts have a raised mark on them so that their orientation can be detected.
