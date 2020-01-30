@@ -1,7 +1,7 @@
 # Documentation for Gazebo Environment for Agile Robotics (GEAR) 2019
 GEAR is the software used by teams participating in the Agile Robotics for Industrial Automation Competition (ARIAC) hosted by the National Institute of Standards and Technology (NIST).
 
-1. [Competition Specifications](./competition_specifications)
+1. [Competition Specifications](./Competition-Specifications)
     * The specifications of the ARIAC competition.
       * Competition scenarios.
       * Sensors available.
