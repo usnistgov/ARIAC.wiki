@@ -97,4 +97,4 @@ sudo apt-get upgrade ariac3
 
 # Next Steps
 
-Now that you have ariac installed, see the [Interacting With Gear](./gear_interface) tutorial for how to use it.
+Now that you have ariac installed, see the [Interacting With Gear](./Tutorials:-Gear-Interface) tutorial for how to use it.
