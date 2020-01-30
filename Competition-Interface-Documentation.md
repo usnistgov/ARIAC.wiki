@@ -23,7 +23,7 @@ During the competition, it is against the rules to control the ARIAC simulation 
 |/ariac/{name}  | Message|  Logical camera's output    |  [osrf_gear/LogicalCameraImage.msg](https://bitbucket.org/osrf/ariac/raw/master/osrf_gear/msg/LogicalCameraImage.msg)  |
 
 
-Note: The string `{name}` is replaced with the name you give the sensor in the config file. See: ./configuration_spec Since the sensor names are unique, it ensures that all sensors publish data to unique topics.
+Note: The string `{name}` is replaced with the name you give the sensor in the config file. See: [Config Spec](./Configuration-Spec) Since the sensor names are unique, it ensures that all sensors publish data to unique topics.
 
 
 ## TF frames
