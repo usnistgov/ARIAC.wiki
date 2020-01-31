@@ -7,7 +7,7 @@
 ### **How many trials will be run?**
 
 The competition will be made up of 15 trial runs.
-Each trial run will use a unique competition scenario configuration, including any combination of [the released agility challenges](https://bitbucket.org/osrf/ariac/wiki/2019/agility_challenges).
+Each trial run will use a unique competition scenario configuration, including any combination of [the released agility challenges](./Agility-Challenges).
 
 ### **Will there be a time limit for each trial run?**
 
