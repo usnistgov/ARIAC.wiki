@@ -8,17 +8,17 @@ A single system must be designed that is agile enough to react to any combinatio
 
 ## What to expect
 
-[The Finals specifications page](./Finals-Specs) has details on how the competition will be evaluated and what can be expected in the unseen competition scenarios.
+The [Finals specifications page](./Finals-Specs) has details on how the competition will be evaluated and what can be expected in the unseen competition scenarios.
 
 ## Preparing your system
 
 To ensure that your system can adapt to previously-unseen scenarios, teams should test their system against all released sample trials and the trial configurations used for the Qualifiers.
-[The competition configuration file specifications page](./Configuration-Spec) has details on how teams can create custom trial configuration files to test their system against additional scenarios.
+The [competition configuration file specifications page](./Configuration-Spec) has details on how teams can create custom trial configuration files to test their system against additional scenarios.
 
 ## Submission process
 
 Each team's system will be evaluated automatically against 15 scenarios.
-The submission process will be the same as during the qualifiers, as outlined on [the automated evaluation page](./Automated-Evaluation).
+The submission process will be the same as during the qualifiers, as outlined on the [automated evaluation page](./Automated-Evaluation).
 Teams must submit new submission files for the Finals in order to be considered as a participant in the finals.
 This is the case even if there were no changes since a team's qualifier submission.
 Submissions will be uploaded via the private workspaces, as in the qualifiers.
@@ -26,7 +26,7 @@ Submissions will be uploaded via the private workspaces, as in the qualifiers.
 
 Teams are also invited to submit an optional one-page synopsis of their approach and its value as an agile robotic system.
 This synopsis will be provided to the human judges as part of their review of systems for judging.
-[The challenge.gov page](https://challenge.gov/a/buzz/challenge/999/ideas/top) summarizes the way in which automated scoring metrics will be combined with the judges' evaluations.
+The [challenge.gov page](https://challenge.gov/a/buzz/challenge/999/ideas/top) summarizes the way in which automated scoring metrics will be combined with the judges' evaluations.
 
 ## Pre-Finals dry-run testing of submissions
 
