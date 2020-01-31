@@ -284,7 +284,7 @@ Repeat the procedure replacing `arm1` with `arm2` to control the second arm.
 
 ### MoveIt ###
 
-See the [ARIAC 2019 MoveIt tutorial](./Tutorials:=Moveit-Interface).
+See the [ARIAC 2019 MoveIt tutorial](./Tutorials:-Moveit-Interface).
 
 # Visualization in RViz #
 
