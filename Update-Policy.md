@@ -1,6 +1,6 @@
 # Policy for updates to the ARIAC software
 
-When changes that will affect participants' code are introduced, the [ARIAC updates page](./updates) will list the change.
+When changes that will affect participants' code are introduced, the [ARIAC updates page](./Updates) will list the change.
 
 ## During the Finals
 The final version of the ARIAC software will be released in advance of the competition Finals so that participants can test their code against that version of the software.
