@@ -34,7 +34,7 @@ GEAR uses [ROS Melodic](http://www.ros.org/).
 ## Gazebo ROS Packages
 
 GEAR uses a custom version of [gazebo_ros_pkgs](http://wiki.ros.org/gazebo_ros_pkgs).
-If you are using [depth cameras](https://github.com/ros-simulation/gazebo_ros_pkgs/pull/902) or want to test the [sensor blackout agility challenge](https://bitbucket.org/osrf/ariac/wiki/2019/agility_challenges#markdown-header-sensor-blackout) then you must build this from source.
+If you are using [depth cameras](https://github.com/ros-simulation/gazebo_ros_pkgs/pull/902) or want to test the [sensor blackout agility challenge](./Agility-Challenges#sensor-blackout) then you must build this from source.
 If you aren't using depth cameras or testing the sensor blackout challenge, then feel free to skip this step.
 Otherwise, clone the customized version into your [catkin workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace).
 
