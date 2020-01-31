@@ -41,7 +41,7 @@ To have your submission validated:
 2. Send an email to ariac@nist.gov with your team name asking for your submission to be validated.
 3. You will receive an email when the results of your submission are available.
 
-## Schedule
+## Schedule (2019) (NOT YET UPDATED for 2020)
 
 
 - Until May 6: Teams test their submission using the mock competition setup on their machine.
