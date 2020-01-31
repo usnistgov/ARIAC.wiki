@@ -6,7 +6,7 @@ _These updates are posted to [this forum thread](https://discourse.ros.org/t/ari
 _To determine the version of the ARIAC software that you're running, check the `~/.ariac/log/performance.log` file, which will contain e.g. "ARIAC VERSION: 2.0.2"._
 _To update your ARIAC software, run `sudo apt-get update && sudo apt-get install ariac3`._
 
-_With each ARIAC software release, a new version of the [automated evaluation setup](./automated_evaluation) will be released that uses the latest ARIAC version. See [these instructions](https://github.com/osrf/ariac-docker/blob/master/README.md#keeping-the-competition-setup-software-up-to-date) for how to update._
+_With each ARIAC software release, a new version of the [automated evaluation setup](./Automated-Evaluation) will be released that uses the latest ARIAC version. See [these instructions](https://github.com/osrf/ariac-docker/blob/master/README.md#keeping-the-competition-setup-software-up-to-date) for how to update._
 
 
 ## 3.0.5 Released 2019, April 25
@@ -39,11 +39,11 @@ This fixes a bug in 3.0.2-0 where the software incorrectly logged its version as
 
 The Part A trial config files for the ARIAC 2019 qualifier have been released in version 3.0.2.
 
-Please see the [qualifier page](./qualifier) to learn how qualification works and the [qualifier scenarios page](./qualifer_scenarios) for details on running the Part A trial configs.
+Please see the [qualifier page](./qualifier) to learn how qualification works and the [qualifier scenarios page](./Qualifer-Scenarios) for details on running the Part A trial configs.
 
 ### Documentation update 2019, March 30
 
-[Fixed mistake in Competition Interface Documentation](./competition_interface_documentation) found in #164.
+[Fixed mistake in Competition Interface Documentation](./Competition-Interface-Documentation) found in #164.
 
 The cheat service `/ariac/submit_tray` is actually named `/ariac/submit_shipment` and has type osrf_gear/SubmitShipment.
 
