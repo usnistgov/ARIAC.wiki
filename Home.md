@@ -15,5 +15,5 @@ Details of the released qualification tasks for ARIAC.
 ## [Finals](https://github.com/usnistgov/ARIAC/wiki/Finals)
 Details of how the ARIAC Finals will run.
 
-## [News](https://github.com/usnistgov/ARIAC/wiki/News)
+## [News](https://github.com/usnistgov/ARIAC/wiki/Updates)
 Details of changes to the ARIAC software and documentation.
