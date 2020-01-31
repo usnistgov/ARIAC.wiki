@@ -28,7 +28,7 @@ There are three different test scenarios that all involve moving products from a
 
 The competition will consist of 15 trials: 5 trials of each of the 3 scenarios. Each trial will receive a score based on completion and efficiency metrics outlined in the Scoring section.
 
-Details of the agility challenges used in these scenarios can be found on the [Agility Challenge](./agility_challenges) page.
+Details of the agility challenges used in these scenarios can be found on the [Agility Challenge](./Agility-Challenges) page.
 
 # Environment
 
@@ -82,7 +82,7 @@ view.
 Sensors can be placed in any free space in the workcell, they do not need to be mounted so that they are touching the conveyor belt/support frame of the storage bin.
 Sensors must be used in a realistic manner and must not exploit any simulation technicalities such as the logical camera seeing through obstructions.
 
-For the details about how to configure the sensor locations, see the [Configuration Specifications](./configuration_spec).
+For the details about how to configure the sensor locations, see the [Configuration Specifications](./Configuration-Spec).
 
 # Order
 An order is an instruction containing kits for the robot system to complete.
@@ -90,7 +90,7 @@ An order is an instruction containing kits for the robot system to complete.
 Each order will specify the list of products to be put in the shipment, including the type and position/orientation of each product.
 An order may require being delivered to a particular AGV.
 
-For more details see [the product specification](./frame_specifications) page.
+For more details see [the product specification](./Frame-Specifications) page.
 
 # Faulty products
 
@@ -102,7 +102,7 @@ Faulty products will not count for any points when the shipment is submitted, an
 
 Performance scores will be automatically calculated for each trial as a combination of performance metrics and costs.
 These will be combined with scores from judges to determine the final winners.
-See [the Scoring Metrics page](./scoring) for more details.
+See [the Scoring Metrics page](./Scoring) for more details.
 
 # Competition process
 
@@ -122,7 +122,7 @@ Each trial will consist of the following steps:
 
 1. The robot system will be notified that the trial is over. The trial is over when time runs out or all Orders have been fulfilled.
 
-For details on how the communication with the competition system is performed during the trial, see the [Competition Interface](./competition_interface_documentation).
+For details on how the communication with the competition system is performed during the trial, see the [Competition Interface](./Competition-Interface-Documentation).
 
 There are no time limits for individual orders, but each trial has a time limit.
 This information is not broadcast by the ARIAC server.
