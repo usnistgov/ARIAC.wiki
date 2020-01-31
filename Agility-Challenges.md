@@ -10,7 +10,7 @@ See the [configuration tutorial](./Configuration-Spec) for how to use these tria
 Sample trial: `sample_not_enough_products.yaml`
 
 Faulty products should not be used to fulfill the orders.
-See [this page](http://wiki.ros.org/ariac/2019/Tutorials/GEARInterface#Faulty_products) for details on working with faulty products.
+See [this page](./Tutorials:-Gear-Interface#faulty-products) for details on working with faulty products.
 
 ## Insufficiently many products
 
@@ -24,7 +24,7 @@ Sample trial: `sample_flipped.yaml`
 
 An order contains products that must be flipped.
 Only the `pulley_part` will ever be requested to be flipped.
-See [this page](./Frame-Specifications#markdown-header-flipped-products) for details on working with flipped parts.
+See [this page](./Frame-Specifications#flipped-products) for details on working with flipped parts.
 
 ## In-process order update
 
