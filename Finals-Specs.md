@@ -22,7 +22,10 @@ One sensor configuration file is to be used for all trials. Teams must provide a
 ### **Are re-runs ever permitted?**
 
 The only circumstance in which re-runs will be warranted are if a bug in the simulation impacts the competitor's performance in a trial.
-If you believe you have been impacted by a bug in the simulation, please [open an issue here](https://bitbucket.org/osrf/ariac/issues?status=new&status=open) to the competition controllers are aware of it. **ZEID - Fix where this should be submitted**
+If you believe you have been impacted by a bug in the simulation, please [open an issue here](https://bitbucket.org/osrf/ariac/issues?status=new&status=open) to the competition controllers are aware of it. 
+
+_**ZEID - Fix where this should be submitted**_
+
 ### **Is control of the arm permitted before the competition has started?**
 
 No, control of anything in the environment is not permitted before the `start_competition` service has been called, including the arm and the AGVs.
