@@ -10,7 +10,7 @@ In order to run GEAR we recommend your computer has:
 - Gazebo >= 9.6.0
 - ROS Melodic
 
-***Comming soon: System Setup tutorial***
+***Coming soon: System Setup tutorial***
 
 ## Alternative system setups
 
