@@ -10,7 +10,7 @@ GEAR is the software used by teams participating in the Agile Robotics for Indus
     * [Product and Coordinate Frame Specifications](./Frame_Specifications)
 2. [System Requirements](./System-Requirements)
     * The system requirements for GEAR.
-3. [Competition Interface](./Competition-Interface)
+3. [Competition Interface](./Competition-Interface-Documentation)
     * How contestants are to communicate with GEAR.
 4. [ARIAC Update Policy](./Update-Policy)
 5. [GEAR Log Files](./Logging)
