@@ -3,7 +3,7 @@
 This page explains the details of agility challenges that may be present in trials.
 Each challenge has at least one accompanying sample trial config file provided in the `config` directory that can be used to practice.
 The sample trial config files explain the expected behavior at the top of the file.
-See the [configuration tutorial](./configuration_spec) for how to use these trial config files.
+See the [configuration tutorial](./Configuration-Spec) for how to use these trial config files.
 
 ## Faulty products
 
@@ -24,7 +24,7 @@ Sample trial: `sample_flipped.yaml`
 
 An order contains products that must be flipped.
 Only the `pulley_part` will ever be requested to be flipped.
-See [this page](./frame_specifications#markdown-header-flipped-products) for details on working with flipped parts.
+See [this page](./Frame-Specifications#markdown-header-flipped-products) for details on working with flipped parts.
 
 ## In-process order update
 
